@@ -1,8 +1,8 @@
 version = 2
 
 [readme]
-source = "31a12f1892d3259fee0a215f53312ae802eb3f3b3d0df3eeedea9b6f3cde515a"
-translation = "dd8e07f2512809a74a1580dd7fe21d7f56f1c3e0d157d775a718a160a1ab520e"
+source = "3c5f969b6012947021d02c9fe67873a89f13c7cf28bce5d8ccd084dd79307f6b"
+translation = "6483df2deff59e2c57f5d56d61da0a45d60f185874a9fdf819d58ad79ae0735d"
 
 [messages.about-line]
 source = """
