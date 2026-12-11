@@ -79,9 +79,9 @@ publish = false
 screenshots = []
 
 [dependencies]
-eframe = "0.37"
-egui = "0.37"
-egui-phosphor = "0.14"
+eframe = "0.38"
+egui = "0.38"
+egui-phosphor = "0.15"
 tray-icon = "0.26"
 tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "macros", "time", "sync"] }
 ureq = "3"
