@@ -93,7 +93,7 @@ png = "0.18"
 # Site icons on the Tailnets tab: the common image formats in, PNG out.
 image = { version = "0.25", default-features = false, features = ["png", "ico", "jpeg", "gif", "webp", "bmp"] }
 # SVG website icons. No text or system fonts: icons are shapes.
-resvg = { version = "0.50", default-features = false }
+resvg = { version = "0.51", default-features = false }
 base64 = "0.23"
 # Talks to the headless browser that takes the websites' pictures (DevTools, on 127.0.0.1).
 tungstenite = { version = "0.30", default-features = false, features = ["handshake"] }
@@ -111,7 +111,7 @@ ttf-parser = "0.25" # Validate system CJK fonts and pick regional faces in colle
 
 [target.'cfg(windows)'.dependencies]
 winreg = "0.56"
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Globalization", "Win32_System_Console", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_Networking_WinInet", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Globalization", "Win32_System_Console", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_Networking_WinInet", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2-foundation = { version = "0.3", default-features = false, features = ["NSString", "NSLocale", "NSArray"] }
