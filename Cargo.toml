@@ -82,7 +82,7 @@ screenshots = []
 eframe = "0.37"
 egui = "0.37"
 egui-phosphor = "0.14"
-tray-icon = "0.26"
+tray-icon = "0.29"
 tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "macros", "time", "sync"] }
 ureq = "3"
 serde = { version = "1", features = ["derive"] }
@@ -117,7 +117,7 @@ windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Globali
 objc2-foundation = { version = "0.3", default-features = false, features = ["NSString", "NSLocale", "NSArray"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-gtk = "0.18"
+gtk = "0.19"
 
 [lints]
 workspace = true

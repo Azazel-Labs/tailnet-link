@@ -167,10 +167,10 @@ impl Gui {
 
         let (menu_tx, menu_rx) = channel();
         let c4 = ctx.clone();
-        MenuEvent::set_event_handler(Some(move |e: MenuEvent| {
+        MenuEvent::set_event_handler(Some(Arc::new(move |e: MenuEvent| {
             let _ = menu_tx.send(e.id);
             c4.request_repaint();
-        }));
+        })));
         // Left-click on the tray icon opens the window.
         let core5 = core.clone();
         TrayIconEvent::set_event_handler(Some(move |e: TrayIconEvent| {
